@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+Pillow
+google-generativeai
+python-dotenv
+selenium
+webdriver-manager
